@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I'm Laiba Siddiqui! 👋
 
-<!--
-**yasir5758590-lgtm/yasir5758590-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BSIT Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a passionate IT student interested in exploring technology and building my skills in software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🎓 Studying Bachelor of Science in Information Technology (BSIT)
+- 💻 Interested in Artificial Intelligence and Machine Learning
+- 🌐 Exploring Web Development
+- 🐍 Learning Python and C++
+- 🔐 Interested in Cyber Security
+- 📚 Always eager to learn new technologies
+
+🛠️ Technical Skills
+
+- Python
+- C++
+- HTML
+- SQL
+- MS Excel
+- Git & GitHub
+
+🎯 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Web Development
+- Cyber Security
+
+🌱 My Goal
+
+To continuously improve my technical skills, work on practical projects, and grow as a software developer.
+
+🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and exploring new opportunities.
+
+Thanks for visiting my profile! 😊
